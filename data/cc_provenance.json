@@ -1,0 +1,1516 @@
+{
+  "created_utc": "2026-11-28T10:43:44Z",
+  "seed": 42,
+  "crawls": {
+    "2018": "CC-MAIN-2018-34",
+    "2019": "CC-MAIN-2019-35",
+    "2020": "CC-MAIN-2020-34",
+    "2021": "CC-MAIN-2021-39",
+    "2022": "CC-MAIN-2022-33",
+    "2023": "CC-MAIN-2023-40",
+    "2024": "CC-MAIN-2024-38",
+    "2025": "CC-MAIN-2025-38",
+    "2026": "CC-MAIN-2026-43"
+  },
+  "filters": {
+    "min_chars": 300,
+    "max_chars": 50000,
+    "store_chars": 20000,
+    "min_words": 40,
+    "dedup": "exact normalized URL + first-1200-char prefix hash per (year, lang)",
+    "lang_detector": "text-only alphabet + stopword heuristic identical across 2018-2026"
+  },
+  "sampling": {
+    "n_random_per_year_lang": 1000,
+    "top_k_domains_per_lang": 10,
+    "domain_cap_per_year": 60,
+    "domain_unit": "full hostname excluding leading www."
+  },
+  "summary": {
+    "total_unique_docs": 19831,
+    "random_docs": 18000,
+    "top_domain_docs": 1851,
+    "by_year_lang_random": {
+      "2018_en": 1000,
+      "2018_ru": 1000,
+      "2019_en": 1000,
+      "2019_ru": 1000,
+      "2020_en": 1000,
+      "2020_ru": 1000,
+      "2021_en": 1000,
+      "2021_ru": 1000,
+      "2022_en": 1000,
+      "2022_ru": 1000,
+      "2023_en": 1000,
+      "2023_ru": 1000,
+      "2024_en": 1000,
+      "2024_ru": 1000,
+      "2025_en": 1000,
+      "2025_ru": 1000,
+      "2026_en": 1000,
+      "2026_ru": 1000
+    }
+  },
+  "selected_domains": {
+    "en": [
+      {
+        "domain": "pubmed.ncbi.nlm.nih.gov",
+        "total_pool_docs": 193,
+        "pre_pool_docs": 125,
+        "post_pool_docs": 68,
+        "years_present": 7
+      },
+      {
+        "domain": "github.com",
+        "total_pool_docs": 186,
+        "pre_pool_docs": 138,
+        "post_pool_docs": 48,
+        "years_present": 9
+      },
+      {
+        "domain": "en.wikipedia.org",
+        "total_pool_docs": 155,
+        "pre_pool_docs": 127,
+        "post_pool_docs": 28,
+        "years_present": 9
+      },
+      {
+        "domain": "archive.org",
+        "total_pool_docs": 134,
+        "pre_pool_docs": 114,
+        "post_pool_docs": 20,
+        "years_present": 9
+      },
+      {
+        "domain": "deviantart.com",
+        "total_pool_docs": 130,
+        "pre_pool_docs": 109,
+        "post_pool_docs": 21,
+        "years_present": 9
+      },
+      {
+        "domain": "books.google.com",
+        "total_pool_docs": 110,
+        "pre_pool_docs": 100,
+        "post_pool_docs": 10,
+        "years_present": 8
+      },
+      {
+        "domain": "music.apple.com",
+        "total_pool_docs": 106,
+        "pre_pool_docs": 84,
+        "post_pool_docs": 22,
+        "years_present": 8
+      },
+      {
+        "domain": "breitbart.com",
+        "total_pool_docs": 99,
+        "pre_pool_docs": 87,
+        "post_pool_docs": 12,
+        "years_present": 9
+      },
+      {
+        "domain": "cbsnews.com",
+        "total_pool_docs": 91,
+        "pre_pool_docs": 64,
+        "post_pool_docs": 27,
+        "years_present": 9
+      },
+      {
+        "domain": "wordpress.org",
+        "total_pool_docs": 89,
+        "pre_pool_docs": 59,
+        "post_pool_docs": 30,
+        "years_present": 9
+      }
+    ],
+    "ru": [
+      {
+        "domain": "ru.wikipedia.org",
+        "total_pool_docs": 82,
+        "pre_pool_docs": 65,
+        "post_pool_docs": 17,
+        "years_present": 9
+      },
+      {
+        "domain": "ru.m.wikipedia.org",
+        "total_pool_docs": 80,
+        "pre_pool_docs": 67,
+        "post_pool_docs": 13,
+        "years_present": 8
+      },
+      {
+        "domain": "kino.mail.ru",
+        "total_pool_docs": 55,
+        "pre_pool_docs": 42,
+        "post_pool_docs": 13,
+        "years_present": 8
+      },
+      {
+        "domain": "lenta.ru",
+        "total_pool_docs": 55,
+        "pre_pool_docs": 40,
+        "post_pool_docs": 15,
+        "years_present": 9
+      },
+      {
+        "domain": "health.mail.ru",
+        "total_pool_docs": 53,
+        "pre_pool_docs": 33,
+        "post_pool_docs": 20,
+        "years_present": 9
+      },
+      {
+        "domain": "kremlin.ru",
+        "total_pool_docs": 52,
+        "pre_pool_docs": 23,
+        "post_pool_docs": 29,
+        "years_present": 9
+      },
+      {
+        "domain": "pogoda.mail.ru",
+        "total_pool_docs": 52,
+        "pre_pool_docs": 29,
+        "post_pool_docs": 23,
+        "years_present": 8
+      },
+      {
+        "domain": "mk.ru",
+        "total_pool_docs": 49,
+        "pre_pool_docs": 39,
+        "post_pool_docs": 10,
+        "years_present": 7
+      },
+      {
+        "domain": "news.rambler.ru",
+        "total_pool_docs": 43,
+        "pre_pool_docs": 25,
+        "post_pool_docs": 18,
+        "years_present": 7
+      },
+      {
+        "domain": "rbc.ru",
+        "total_pool_docs": 39,
+        "pre_pool_docs": 18,
+        "post_pool_docs": 21,
+        "years_present": 8
+      }
+    ]
+  },
+  "years": {
+    "2018": {
+      "year": 2018,
+      "crawl": "CC-MAIN-2018-34",
+      "total_wet_files": 71520,
+      "selected_shards": [
+        "crawl-data/CC-MAIN-2018-34/segments/1534221209040.29/wet/CC-MAIN-20180814131141-20180814151141-00307.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221209585.18/wet/CC-MAIN-20180814205439-20180814225439-00036.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221210133.37/wet/CC-MAIN-20180815141842-20180815161842-00675.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221210413.14/wet/CC-MAIN-20180816034902-20180816054902-00595.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221211000.35/wet/CC-MAIN-20180816132758-20180816152758-00558.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221211403.34/wet/CC-MAIN-20180817010303-20180817030303-00032.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221212040.27/wet/CC-MAIN-20180817104238-20180817124238-00123.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221212639.36/wet/CC-MAIN-20180817163057-20180817183057-00196.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221213286.48/wet/CC-MAIN-20180818040558-20180818060558-00534.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221214713.45/wet/CC-MAIN-20180819070943-20180819090943-00157.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221215858.81/wet/CC-MAIN-20180820062343-20180820082343-00221.warc.wet.gz",
+        "crawl-data/CC-MAIN-2018-34/segments/1534221217354.65/wet/CC-MAIN-20180820215248-20180820235248-00412.warc.wet.gz"
+      ],
+      "shard_stats": [
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221209040.29/wet/CC-MAIN-20180814131141-20180814151141-00307.warc.wet.gz",
+          "bytes": 106638269,
+          "dl_sec": 3.01,
+          "raw_records": 35888,
+          "len_pass": 34060,
+          "en_kept": 12683,
+          "ru_kept": 2965,
+          "parse_sec": 16.1
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221209585.18/wet/CC-MAIN-20180814205439-20180814225439-00036.warc.wet.gz",
+          "bytes": 111180950,
+          "dl_sec": 3.71,
+          "raw_records": 35873,
+          "len_pass": 33978,
+          "en_kept": 12577,
+          "ru_kept": 2900,
+          "parse_sec": 42.15
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221210133.37/wet/CC-MAIN-20180815141842-20180815161842-00675.warc.wet.gz",
+          "bytes": 105734670,
+          "dl_sec": 3.39,
+          "raw_records": 36111,
+          "len_pass": 34220,
+          "en_kept": 12838,
+          "ru_kept": 2951,
+          "parse_sec": 29.2
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221210413.14/wet/CC-MAIN-20180816034902-20180816054902-00595.warc.wet.gz",
+          "bytes": 105750801,
+          "dl_sec": 27.4,
+          "raw_records": 35109,
+          "len_pass": 33438,
+          "en_kept": 12345,
+          "ru_kept": 2848,
+          "parse_sec": 15.68
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221211000.35/wet/CC-MAIN-20180816132758-20180816152758-00558.warc.wet.gz",
+          "bytes": 106343868,
+          "dl_sec": 14.3,
+          "raw_records": 35029,
+          "len_pass": 33279,
+          "en_kept": 12265,
+          "ru_kept": 2753,
+          "parse_sec": 28.42
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221211403.34/wet/CC-MAIN-20180817010303-20180817030303-00032.warc.wet.gz",
+          "bytes": 107746464,
+          "dl_sec": 3.94,
+          "raw_records": 35562,
+          "len_pass": 33750,
+          "en_kept": 12607,
+          "ru_kept": 2793,
+          "parse_sec": 40.59
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221212040.27/wet/CC-MAIN-20180817104238-20180817124238-00123.warc.wet.gz",
+          "bytes": 108718156,
+          "dl_sec": 14.07,
+          "raw_records": 35802,
+          "len_pass": 34062,
+          "en_kept": 12783,
+          "ru_kept": 2870,
+          "parse_sec": 28.82
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221212639.36/wet/CC-MAIN-20180817163057-20180817183057-00196.warc.wet.gz",
+          "bytes": 103861808,
+          "dl_sec": 15.48,
+          "raw_records": 35204,
+          "len_pass": 33426,
+          "en_kept": 12358,
+          "ru_kept": 2806,
+          "parse_sec": 28.63
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221213286.48/wet/CC-MAIN-20180818040558-20180818060558-00534.warc.wet.gz",
+          "bytes": 106713746,
+          "dl_sec": 15.37,
+          "raw_records": 35643,
+          "len_pass": 33731,
+          "en_kept": 12390,
+          "ru_kept": 2800,
+          "parse_sec": 28.35
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221214713.45/wet/CC-MAIN-20180819070943-20180819090943-00157.warc.wet.gz",
+          "bytes": 105453682,
+          "dl_sec": 15.36,
+          "raw_records": 35110,
+          "len_pass": 33336,
+          "en_kept": 12392,
+          "ru_kept": 2885,
+          "parse_sec": 28.41
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221215858.81/wet/CC-MAIN-20180820062343-20180820082343-00221.warc.wet.gz",
+          "bytes": 105987111,
+          "dl_sec": 15.09,
+          "raw_records": 35376,
+          "len_pass": 33542,
+          "en_kept": 12238,
+          "ru_kept": 2873,
+          "parse_sec": 28.5
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2018-34/segments/1534221217354.65/wet/CC-MAIN-20180820215248-20180820235248-00412.warc.wet.gz",
+          "bytes": 103967574,
+          "dl_sec": 15.27,
+          "raw_records": 35000,
+          "len_pass": 33231,
+          "en_kept": 12567,
+          "ru_kept": 2752,
+          "parse_sec": 28.11
+        }
+      ],
+      "raw_records_scanned": 425707,
+      "len_pass": 404053,
+      "before_dedup": 184239,
+      "after_dedup_en": 148770,
+      "after_dedup_ru": 34069
+    },
+    "2019": {
+      "year": 2019,
+      "crawl": "CC-MAIN-2019-35",
+      "total_wet_files": 56000,
+      "selected_shards": [
+        "crawl-data/CC-MAIN-2019-35/segments/1566027313259.30/wet/CC-MAIN-20190817123129-20190817145129-00538.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027314732.59/wet/CC-MAIN-20190819114330-20190819140330-00387.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027314959.58/wet/CC-MAIN-20190819201207-20190819223207-00004.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027315132.71/wet/CC-MAIN-20190819221806-20190820003806-00033.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027315222.14/wet/CC-MAIN-20190820024110-20190820050110-00206.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027316150.53/wet/CC-MAIN-20190821174152-20190821200152-00163.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027317688.48/wet/CC-MAIN-20190822235908-20190823021908-00270.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027319470.94/wet/CC-MAIN-20190824020840-20190824042840-00459.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027321140.82/wet/CC-MAIN-20190824130424-20190824152424-00392.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027330750.45/wet/CC-MAIN-20190825151521-20190825173521-00290.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027330907.46/wet/CC-MAIN-20190825215958-20190826001958-00077.warc.wet.gz",
+        "crawl-data/CC-MAIN-2019-35/segments/1566027330913.72/wet/CC-MAIN-20190826000512-20190826022512-00022.warc.wet.gz"
+      ],
+      "shard_stats": [
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027313259.30/wet/CC-MAIN-20190817123129-20190817145129-00538.warc.wet.gz",
+          "bytes": 176336304,
+          "dl_sec": 5.0,
+          "raw_records": 50598,
+          "len_pass": 47628,
+          "en_kept": 16913,
+          "ru_kept": 2928,
+          "parse_sec": 23.93
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027314732.59/wet/CC-MAIN-20190819114330-20190819140330-00387.warc.wet.gz",
+          "bytes": 184439429,
+          "dl_sec": 5.84,
+          "raw_records": 52183,
+          "len_pass": 49002,
+          "en_kept": 17857,
+          "ru_kept": 2956,
+          "parse_sec": 62.94
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027314959.58/wet/CC-MAIN-20190819201207-20190819223207-00004.warc.wet.gz",
+          "bytes": 184527954,
+          "dl_sec": 5.54,
+          "raw_records": 52831,
+          "len_pass": 49580,
+          "en_kept": 17691,
+          "ru_kept": 3079,
+          "parse_sec": 62.77
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027315132.71/wet/CC-MAIN-20190819221806-20190820003806-00033.warc.wet.gz",
+          "bytes": 177946466,
+          "dl_sec": 41.56,
+          "raw_records": 51088,
+          "len_pass": 48067,
+          "en_kept": 17126,
+          "ru_kept": 2982,
+          "parse_sec": 23.14
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027315222.14/wet/CC-MAIN-20190820024110-20190820050110-00206.warc.wet.gz",
+          "bytes": 183550387,
+          "dl_sec": 5.41,
+          "raw_records": 52267,
+          "len_pass": 49009,
+          "en_kept": 17452,
+          "ru_kept": 3091,
+          "parse_sec": 61.26
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027316150.53/wet/CC-MAIN-20190821174152-20190821200152-00163.warc.wet.gz",
+          "bytes": 179172919,
+          "dl_sec": 5.26,
+          "raw_records": 51573,
+          "len_pass": 48406,
+          "en_kept": 17309,
+          "ru_kept": 2928,
+          "parse_sec": 61.08
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027317688.48/wet/CC-MAIN-20190822235908-20190823021908-00270.warc.wet.gz",
+          "bytes": 185852607,
+          "dl_sec": 42.13,
+          "raw_records": 52161,
+          "len_pass": 48963,
+          "en_kept": 17021,
+          "ru_kept": 3106,
+          "parse_sec": 23.3
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027319470.94/wet/CC-MAIN-20190824020840-20190824042840-00459.warc.wet.gz",
+          "bytes": 179616281,
+          "dl_sec": 8.45,
+          "raw_records": 51344,
+          "len_pass": 48154,
+          "en_kept": 17220,
+          "ru_kept": 2888,
+          "parse_sec": 57.61
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027321140.82/wet/CC-MAIN-20190824130424-20190824152424-00392.warc.wet.gz",
+          "bytes": 184819918,
+          "dl_sec": 7.22,
+          "raw_records": 52239,
+          "len_pass": 49088,
+          "en_kept": 17613,
+          "ru_kept": 3091,
+          "parse_sec": 58.7
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027330750.45/wet/CC-MAIN-20190825151521-20190825173521-00290.warc.wet.gz",
+          "bytes": 179416184,
+          "dl_sec": 22.14,
+          "raw_records": 51193,
+          "len_pass": 48076,
+          "en_kept": 17246,
+          "ru_kept": 2850,
+          "parse_sec": 42.54
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027330907.46/wet/CC-MAIN-20190825215958-20190826001958-00077.warc.wet.gz",
+          "bytes": 187473728,
+          "dl_sec": 24.33,
+          "raw_records": 52343,
+          "len_pass": 49051,
+          "en_kept": 17726,
+          "ru_kept": 3019,
+          "parse_sec": 42.07
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2019-35/segments/1566027330913.72/wet/CC-MAIN-20190826000512-20190826022512-00022.warc.wet.gz",
+          "bytes": 181355367,
+          "dl_sec": 23.27,
+          "raw_records": 52160,
+          "len_pass": 48940,
+          "en_kept": 17567,
+          "ru_kept": 3077,
+          "parse_sec": 23.32
+        }
+      ],
+      "raw_records_scanned": 621980,
+      "len_pass": 583964,
+      "before_dedup": 244736,
+      "after_dedup_en": 205776,
+      "after_dedup_ru": 35835
+    },
+    "2020": {
+      "year": 2020,
+      "crawl": "CC-MAIN-2020-34",
+      "total_wet_files": 60000,
+      "selected_shards": [
+        "crawl-data/CC-MAIN-2020-34/segments/1596439735860.28/wet/CC-MAIN-20200804043709-20200804073709-00064.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439735867.93/wet/CC-MAIN-20200804102630-20200804132630-00482.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439735909.19/wet/CC-MAIN-20200805035535-20200805065535-00101.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439735939.26/wet/CC-MAIN-20200805094821-20200805124821-00204.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439735963.64/wet/CC-MAIN-20200805153603-20200805183603-00108.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439736057.87/wet/CC-MAIN-20200810145103-20200810175103-00105.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439737883.59/wet/CC-MAIN-20200808135620-20200808165620-00223.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439738858.45/wet/CC-MAIN-20200811235207-20200812025207-00599.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439738944.95/wet/CC-MAIN-20200812200445-20200812230445-00273.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439738950.31/wet/CC-MAIN-20200812225607-20200813015607-00135.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439738964.20/wet/CC-MAIN-20200813073451-20200813103451-00309.warc.wet.gz",
+        "crawl-data/CC-MAIN-2020-34/segments/1596439739347.81/wet/CC-MAIN-20200814160701-20200814190701-00553.warc.wet.gz"
+      ],
+      "shard_stats": [
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439735860.28/wet/CC-MAIN-20200804043709-20200804073709-00064.warc.wet.gz",
+          "bytes": 127120199,
+          "dl_sec": 4.15,
+          "raw_records": 37418,
+          "len_pass": 35464,
+          "en_kept": 12765,
+          "ru_kept": 2112,
+          "parse_sec": 31.99
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439735867.93/wet/CC-MAIN-20200804102630-20200804132630-00482.warc.wet.gz",
+          "bytes": 144875042,
+          "dl_sec": 4.61,
+          "raw_records": 41015,
+          "len_pass": 38865,
+          "en_kept": 14021,
+          "ru_kept": 2341,
+          "parse_sec": 48.21
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439735909.19/wet/CC-MAIN-20200805035535-20200805065535-00101.warc.wet.gz",
+          "bytes": 124339603,
+          "dl_sec": 4.1,
+          "raw_records": 36704,
+          "len_pass": 34729,
+          "en_kept": 12525,
+          "ru_kept": 2028,
+          "parse_sec": 32.81
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439735939.26/wet/CC-MAIN-20200805094821-20200805124821-00204.warc.wet.gz",
+          "bytes": 138704277,
+          "dl_sec": 17.61,
+          "raw_records": 41196,
+          "len_pass": 39100,
+          "en_kept": 14137,
+          "ru_kept": 2368,
+          "parse_sec": 18.52
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439735963.64/wet/CC-MAIN-20200805153603-20200805183603-00108.warc.wet.gz",
+          "bytes": 141000645,
+          "dl_sec": 17.22,
+          "raw_records": 40640,
+          "len_pass": 38415,
+          "en_kept": 13736,
+          "ru_kept": 2208,
+          "parse_sec": 33.77
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439736057.87/wet/CC-MAIN-20200810145103-20200810175103-00105.warc.wet.gz",
+          "bytes": 130663458,
+          "dl_sec": 4.1,
+          "raw_records": 38015,
+          "len_pass": 35932,
+          "en_kept": 12951,
+          "ru_kept": 2094,
+          "parse_sec": 46.95
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439737883.59/wet/CC-MAIN-20200808135620-20200808165620-00223.warc.wet.gz",
+          "bytes": 143375026,
+          "dl_sec": 16.81,
+          "raw_records": 41120,
+          "len_pass": 38928,
+          "en_kept": 14117,
+          "ru_kept": 2288,
+          "parse_sec": 32.43
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439738858.45/wet/CC-MAIN-20200811235207-20200812025207-00599.warc.wet.gz",
+          "bytes": 140352980,
+          "dl_sec": 16.71,
+          "raw_records": 41252,
+          "len_pass": 39113,
+          "en_kept": 14270,
+          "ru_kept": 2233,
+          "parse_sec": 33.41
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439738944.95/wet/CC-MAIN-20200812200445-20200812230445-00273.warc.wet.gz",
+          "bytes": 138177667,
+          "dl_sec": 18.2,
+          "raw_records": 40708,
+          "len_pass": 38633,
+          "en_kept": 13795,
+          "ru_kept": 2302,
+          "parse_sec": 33.38
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439738950.31/wet/CC-MAIN-20200812225607-20200813015607-00135.warc.wet.gz",
+          "bytes": 140058987,
+          "dl_sec": 17.3,
+          "raw_records": 40900,
+          "len_pass": 38712,
+          "en_kept": 13920,
+          "ru_kept": 2302,
+          "parse_sec": 33.26
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439738964.20/wet/CC-MAIN-20200813073451-20200813103451-00309.warc.wet.gz",
+          "bytes": 137952315,
+          "dl_sec": 18.41,
+          "raw_records": 40524,
+          "len_pass": 38348,
+          "en_kept": 13694,
+          "ru_kept": 2276,
+          "parse_sec": 32.74
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2020-34/segments/1596439739347.81/wet/CC-MAIN-20200814160701-20200814190701-00553.warc.wet.gz",
+          "bytes": 139448906,
+          "dl_sec": 17.36,
+          "raw_records": 40402,
+          "len_pass": 38061,
+          "en_kept": 13774,
+          "ru_kept": 2206,
+          "parse_sec": 32.55
+        }
+      ],
+      "raw_records_scanned": 479894,
+      "len_pass": 454300,
+      "before_dedup": 190463,
+      "after_dedup_en": 159735,
+      "after_dedup_ru": 26567
+    },
+    "2021": {
+      "year": 2021,
+      "crawl": "CC-MAIN-2021-39",
+      "total_wet_files": 72000,
+      "selected_shards": [
+        "crawl-data/CC-MAIN-2021-39/segments/1631780055645.75/wet/CC-MAIN-20210917120628-20210917150628-00479.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780056548.77/wet/CC-MAIN-20210918154248-20210918184248-00218.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780056578.5/wet/CC-MAIN-20210918214805-20210919004805-00657.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780057366.40/wet/CC-MAIN-20210922132653-20210922162653-00702.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780057417.92/wet/CC-MAIN-20210923074537-20210923104537-00213.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780057421.82/wet/CC-MAIN-20210923104706-20210923134706-00003.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780057508.83/wet/CC-MAIN-20210924080328-20210924110328-00215.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780057558.23/wet/CC-MAIN-20210924140738-20210924170738-00654.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780057580.39/wet/CC-MAIN-20210924201616-20210924231616-00694.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780057861.0/wet/CC-MAIN-20210926114012-20210926144012-00143.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780058263.20/wet/CC-MAIN-20210927030035-20210927060035-00274.warc.wet.gz",
+        "crawl-data/CC-MAIN-2021-39/segments/1631780058552.54/wet/CC-MAIN-20210927211955-20210928001955-00109.warc.wet.gz"
+      ],
+      "shard_stats": [
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780055645.75/wet/CC-MAIN-20210917120628-20210917150628-00479.warc.wet.gz",
+          "bytes": 129888786,
+          "dl_sec": 4.08,
+          "raw_records": 39189,
+          "len_pass": 37222,
+          "en_kept": 13847,
+          "ru_kept": 2153,
+          "parse_sec": 39.41
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780056548.77/wet/CC-MAIN-20210918154248-20210918184248-00218.warc.wet.gz",
+          "bytes": 134336889,
+          "dl_sec": 4.23,
+          "raw_records": 41077,
+          "len_pass": 39023,
+          "en_kept": 14615,
+          "ru_kept": 2236,
+          "parse_sec": 41.13
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780056578.5/wet/CC-MAIN-20210918214805-20210919004805-00657.warc.wet.gz",
+          "bytes": 135768626,
+          "dl_sec": 4.29,
+          "raw_records": 40745,
+          "len_pass": 38678,
+          "en_kept": 14634,
+          "ru_kept": 2317,
+          "parse_sec": 50.05
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780057366.40/wet/CC-MAIN-20210922132653-20210922162653-00702.warc.wet.gz",
+          "bytes": 133780372,
+          "dl_sec": 12.13,
+          "raw_records": 40462,
+          "len_pass": 38476,
+          "en_kept": 14376,
+          "ru_kept": 2147,
+          "parse_sec": 33.25
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780057417.92/wet/CC-MAIN-20210923074537-20210923104537-00213.warc.wet.gz",
+          "bytes": 130797551,
+          "dl_sec": 10.16,
+          "raw_records": 39950,
+          "len_pass": 37923,
+          "en_kept": 14258,
+          "ru_kept": 2232,
+          "parse_sec": 30.29
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780057421.82/wet/CC-MAIN-20210923104706-20210923134706-00003.warc.wet.gz",
+          "bytes": 131307081,
+          "dl_sec": 35.85,
+          "raw_records": 40288,
+          "len_pass": 38153,
+          "en_kept": 14242,
+          "ru_kept": 2194,
+          "parse_sec": 33.02
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780057508.83/wet/CC-MAIN-20210924080328-20210924110328-00215.warc.wet.gz",
+          "bytes": 133727159,
+          "dl_sec": 4.42,
+          "raw_records": 40040,
+          "len_pass": 37887,
+          "en_kept": 14250,
+          "ru_kept": 2246,
+          "parse_sec": 33.09
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780057558.23/wet/CC-MAIN-20210924140738-20210924170738-00654.warc.wet.gz",
+          "bytes": 133828789,
+          "dl_sec": 3.74,
+          "raw_records": 40317,
+          "len_pass": 38122,
+          "en_kept": 14344,
+          "ru_kept": 2313,
+          "parse_sec": 47.69
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780057580.39/wet/CC-MAIN-20210924201616-20210924231616-00694.warc.wet.gz",
+          "bytes": 133206516,
+          "dl_sec": 19.58,
+          "raw_records": 40405,
+          "len_pass": 38413,
+          "en_kept": 14225,
+          "ru_kept": 2207,
+          "parse_sec": 32.99
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780057861.0/wet/CC-MAIN-20210926114012-20210926144012-00143.warc.wet.gz",
+          "bytes": 131767705,
+          "dl_sec": 17.81,
+          "raw_records": 40090,
+          "len_pass": 37912,
+          "en_kept": 14228,
+          "ru_kept": 2277,
+          "parse_sec": 17.94
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780058263.20/wet/CC-MAIN-20210927030035-20210927060035-00274.warc.wet.gz",
+          "bytes": 132086394,
+          "dl_sec": 15.98,
+          "raw_records": 39707,
+          "len_pass": 37548,
+          "en_kept": 13983,
+          "ru_kept": 2222,
+          "parse_sec": 35.88
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2021-39/segments/1631780058552.54/wet/CC-MAIN-20210927211955-20210928001955-00109.warc.wet.gz",
+          "bytes": 130690722,
+          "dl_sec": 17.43,
+          "raw_records": 39889,
+          "len_pass": 37722,
+          "en_kept": 14339,
+          "ru_kept": 2226,
+          "parse_sec": 32.71
+        }
+      ],
+      "raw_records_scanned": 482159,
+      "len_pass": 457079,
+      "before_dedup": 198111,
+      "after_dedup_en": 167730,
+      "after_dedup_ru": 26605
+    },
+    "2022": {
+      "year": 2022,
+      "crawl": "CC-MAIN-2022-33",
+      "total_wet_files": 80000,
+      "selected_shards": [
+        "crawl-data/CC-MAIN-2022-33/segments/1659882570730.59/wet/CC-MAIN-20220807211157-20220808001157-00462.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882571147.84/wet/CC-MAIN-20220810040253-20220810070253-00495.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882571190.0/wet/CC-MAIN-20220810131127-20220810161127-00561.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882571234.82/wet/CC-MAIN-20220811042804-20220811072804-00713.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882571284.54/wet/CC-MAIN-20220811103305-20220811133305-00043.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882571597.73/wet/CC-MAIN-20220812075544-20220812105544-00380.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882572021.17/wet/CC-MAIN-20220814083156-20220814113156-00156.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882572192.79/wet/CC-MAIN-20220815145459-20220815175459-00443.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882572833.95/wet/CC-MAIN-20220817032054-20220817062054-00236.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882572898.29/wet/CC-MAIN-20220817092402-20220817122402-00362.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882573104.24/wet/CC-MAIN-20220817183340-20220817213340-00401.warc.wet.gz",
+        "crawl-data/CC-MAIN-2022-33/segments/1659882573118.26/wet/CC-MAIN-20220817213446-20220818003446-00252.warc.wet.gz"
+      ],
+      "shard_stats": [
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882570730.59/wet/CC-MAIN-20220807211157-20220808001157-00462.warc.wet.gz",
+          "bytes": 99834052,
+          "dl_sec": 3.38,
+          "raw_records": 31446,
+          "len_pass": 29375,
+          "en_kept": 11215,
+          "ru_kept": 1565,
+          "parse_sec": 37.52
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882571147.84/wet/CC-MAIN-20220810040253-20220810070253-00495.warc.wet.gz",
+          "bytes": 99053308,
+          "dl_sec": 3.29,
+          "raw_records": 31123,
+          "len_pass": 29108,
+          "en_kept": 11288,
+          "ru_kept": 1447,
+          "parse_sec": 37.88
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882571190.0/wet/CC-MAIN-20220810131127-20220810161127-00561.warc.wet.gz",
+          "bytes": 99410452,
+          "dl_sec": 3.24,
+          "raw_records": 32104,
+          "len_pass": 30122,
+          "en_kept": 11448,
+          "ru_kept": 1528,
+          "parse_sec": 38.48
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882571234.82/wet/CC-MAIN-20220811042804-20220811072804-00713.warc.wet.gz",
+          "bytes": 97249876,
+          "dl_sec": 3.44,
+          "raw_records": 31319,
+          "len_pass": 29247,
+          "en_kept": 10952,
+          "ru_kept": 1501,
+          "parse_sec": 14.03
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882571284.54/wet/CC-MAIN-20220811103305-20220811133305-00043.warc.wet.gz",
+          "bytes": 102529929,
+          "dl_sec": 3.48,
+          "raw_records": 31772,
+          "len_pass": 29580,
+          "en_kept": 11271,
+          "ru_kept": 1516,
+          "parse_sec": 25.35
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882571597.73/wet/CC-MAIN-20220812075544-20220812105544-00380.warc.wet.gz",
+          "bytes": 102526845,
+          "dl_sec": 3.42,
+          "raw_records": 31337,
+          "len_pass": 29309,
+          "en_kept": 11305,
+          "ru_kept": 1427,
+          "parse_sec": 36.62
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882572021.17/wet/CC-MAIN-20220814083156-20220814113156-00156.warc.wet.gz",
+          "bytes": 100702801,
+          "dl_sec": 23.91,
+          "raw_records": 31309,
+          "len_pass": 29016,
+          "en_kept": 11078,
+          "ru_kept": 1468,
+          "parse_sec": 13.74
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882572192.79/wet/CC-MAIN-20220815145459-20220815175459-00443.warc.wet.gz",
+          "bytes": 97125184,
+          "dl_sec": 12.82,
+          "raw_records": 31579,
+          "len_pass": 29244,
+          "en_kept": 11153,
+          "ru_kept": 1526,
+          "parse_sec": 24.77
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882572833.95/wet/CC-MAIN-20220817032054-20220817062054-00236.warc.wet.gz",
+          "bytes": 97105696,
+          "dl_sec": 4.82,
+          "raw_records": 31291,
+          "len_pass": 28890,
+          "en_kept": 11027,
+          "ru_kept": 1501,
+          "parse_sec": 34.06
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882572898.29/wet/CC-MAIN-20220817092402-20220817122402-00362.warc.wet.gz",
+          "bytes": 98903672,
+          "dl_sec": 12.45,
+          "raw_records": 31679,
+          "len_pass": 29040,
+          "en_kept": 11013,
+          "ru_kept": 1454,
+          "parse_sec": 24.6
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882573104.24/wet/CC-MAIN-20220817183340-20220817213340-00401.warc.wet.gz",
+          "bytes": 100929528,
+          "dl_sec": 26.63,
+          "raw_records": 31219,
+          "len_pass": 28735,
+          "en_kept": 11004,
+          "ru_kept": 1440,
+          "parse_sec": 13.31
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2022-33/segments/1659882573118.26/wet/CC-MAIN-20220817213446-20220818003446-00252.warc.wet.gz",
+          "bytes": 97271380,
+          "dl_sec": 27.9,
+          "raw_records": 31361,
+          "len_pass": 28850,
+          "en_kept": 11106,
+          "ru_kept": 1465,
+          "parse_sec": 13.33
+        }
+      ],
+      "raw_records_scanned": 377539,
+      "len_pass": 350516,
+      "before_dedup": 151698,
+      "after_dedup_en": 130266,
+      "after_dedup_ru": 17705
+    },
+    "2023": {
+      "year": 2023,
+      "crawl": "CC-MAIN-2023-40",
+      "total_wet_files": 90000,
+      "selected_shards": [
+        "crawl-data/CC-MAIN-2023-40/segments/1695233506027.39/wet/CC-MAIN-20230921105806-20230921135806-00605.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233506029.42/wet/CC-MAIN-20230921174008-20230921204008-00717.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233506320.28/wet/CC-MAIN-20230922002008-20230922032008-00675.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233506480.7/wet/CC-MAIN-20230923094750-20230923124750-00534.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233506632.31/wet/CC-MAIN-20230924091344-20230924121344-00175.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233510284.49/wet/CC-MAIN-20230927071345-20230927101345-00510.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233510412.43/wet/CC-MAIN-20230928130936-20230928160936-00533.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233510501.83/wet/CC-MAIN-20230929090526-20230929120526-00788.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233510520.98/wet/CC-MAIN-20230929154432-20230929184432-00193.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233510697.51/wet/CC-MAIN-20230930145921-20230930175921-00715.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233511369.62/wet/CC-MAIN-20231004120203-20231004150203-00147.warc.wet.gz",
+        "crawl-data/CC-MAIN-2023-40/segments/1695233511386.54/wet/CC-MAIN-20231004152134-20231004182134-00024.warc.wet.gz"
+      ],
+      "shard_stats": [
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233506027.39/wet/CC-MAIN-20230921105806-20230921135806-00605.warc.wet.gz",
+          "bytes": 114790216,
+          "dl_sec": 3.67,
+          "raw_records": 37809,
+          "len_pass": 36034,
+          "en_kept": 13190,
+          "ru_kept": 1832,
+          "parse_sec": 30.7
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233506029.42/wet/CC-MAIN-20230921174008-20230921204008-00717.warc.wet.gz",
+          "bytes": 116810883,
+          "dl_sec": 35.14,
+          "raw_records": 37718,
+          "len_pass": 35869,
+          "en_kept": 13294,
+          "ru_kept": 1832,
+          "parse_sec": 17.49
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233506320.28/wet/CC-MAIN-20230922002008-20230922032008-00675.warc.wet.gz",
+          "bytes": 114960776,
+          "dl_sec": 3.05,
+          "raw_records": 37471,
+          "len_pass": 35648,
+          "en_kept": 13129,
+          "ru_kept": 1743,
+          "parse_sec": 16.92
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233506480.7/wet/CC-MAIN-20230923094750-20230923124750-00534.warc.wet.gz",
+          "bytes": 116188688,
+          "dl_sec": 16.1,
+          "raw_records": 37901,
+          "len_pass": 35735,
+          "en_kept": 13209,
+          "ru_kept": 1845,
+          "parse_sec": 31.44
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233506632.31/wet/CC-MAIN-20230924091344-20230924121344-00175.warc.wet.gz",
+          "bytes": 114196605,
+          "dl_sec": 18.76,
+          "raw_records": 37912,
+          "len_pass": 35522,
+          "en_kept": 13210,
+          "ru_kept": 1890,
+          "parse_sec": 30.74
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233510284.49/wet/CC-MAIN-20230927071345-20230927101345-00510.warc.wet.gz",
+          "bytes": 114949083,
+          "dl_sec": 16.85,
+          "raw_records": 37470,
+          "len_pass": 34635,
+          "en_kept": 12907,
+          "ru_kept": 1778,
+          "parse_sec": 30.52
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233510412.43/wet/CC-MAIN-20230928130936-20230928160936-00533.warc.wet.gz",
+          "bytes": 111894486,
+          "dl_sec": 17.08,
+          "raw_records": 37184,
+          "len_pass": 34210,
+          "en_kept": 12622,
+          "ru_kept": 1774,
+          "parse_sec": 29.77
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233510501.83/wet/CC-MAIN-20230929090526-20230929120526-00788.warc.wet.gz",
+          "bytes": 109525263,
+          "dl_sec": 16.45,
+          "raw_records": 36922,
+          "len_pass": 33892,
+          "en_kept": 12582,
+          "ru_kept": 1786,
+          "parse_sec": 28.91
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233510520.98/wet/CC-MAIN-20230929154432-20230929184432-00193.warc.wet.gz",
+          "bytes": 110534570,
+          "dl_sec": 15.17,
+          "raw_records": 36951,
+          "len_pass": 33940,
+          "en_kept": 12788,
+          "ru_kept": 1716,
+          "parse_sec": 28.78
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233510697.51/wet/CC-MAIN-20230930145921-20230930175921-00715.warc.wet.gz",
+          "bytes": 113934864,
+          "dl_sec": 15.61,
+          "raw_records": 37170,
+          "len_pass": 34009,
+          "en_kept": 12691,
+          "ru_kept": 1716,
+          "parse_sec": 29.03
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233511369.62/wet/CC-MAIN-20231004120203-20231004150203-00147.warc.wet.gz",
+          "bytes": 111848349,
+          "dl_sec": 15.38,
+          "raw_records": 36996,
+          "len_pass": 33924,
+          "en_kept": 12661,
+          "ru_kept": 1797,
+          "parse_sec": 28.99
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2023-40/segments/1695233511386.54/wet/CC-MAIN-20231004152134-20231004182134-00024.warc.wet.gz",
+          "bytes": 113662783,
+          "dl_sec": 15.65,
+          "raw_records": 37288,
+          "len_pass": 34205,
+          "en_kept": 12676,
+          "ru_kept": 1780,
+          "parse_sec": 28.73
+        }
+      ],
+      "raw_records_scanned": 448792,
+      "len_pass": 417623,
+      "before_dedup": 176448,
+      "after_dedup_en": 153113,
+      "after_dedup_ru": 21411
+    },
+    "2024": {
+      "year": 2024,
+      "crawl": "CC-MAIN-2024-38",
+      "total_wet_files": 90000,
+      "selected_shards": [
+        "crawl-data/CC-MAIN-2024-38/segments/1725700650976.41/wet/CC-MAIN-20240908083737-20240908113737-00697.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725700651303.70/wet/CC-MAIN-20240910161250-20240910191250-00651.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725700651440.11/wet/CC-MAIN-20240912074814-20240912104814-00084.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725700651460.54/wet/CC-MAIN-20240912142729-20240912172729-00084.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725700651523.40/wet/CC-MAIN-20240913133933-20240913163933-00171.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725700651535.66/wet/CC-MAIN-20240913165920-20240913195920-00559.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725700651835.68/wet/CC-MAIN-20240918000844-20240918030844-00400.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725700651899.75/wet/CC-MAIN-20240918133146-20240918163146-00626.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725700652138.47/wet/CC-MAIN-20240920054402-20240920084402-00242.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725700652278.82/wet/CC-MAIN-20240920122604-20240920152604-00701.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725701419169.94/wet/CC-MAIN-20240920154713-20240920184713-00532.warc.wet.gz",
+        "crawl-data/CC-MAIN-2024-38/segments/1725701423570.98/wet/CC-MAIN-20240920190822-20240920220822-00230.warc.wet.gz"
+      ],
+      "shard_stats": [
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725700650976.41/wet/CC-MAIN-20240908083737-20240908113737-00697.warc.wet.gz",
+          "bytes": 98585243,
+          "dl_sec": 3.54,
+          "raw_records": 30886,
+          "len_pass": 29144,
+          "en_kept": 10019,
+          "ru_kept": 1676,
+          "parse_sec": 25.24
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725700651303.70/wet/CC-MAIN-20240910161250-20240910191250-00651.warc.wet.gz",
+          "bytes": 96721536,
+          "dl_sec": 3.74,
+          "raw_records": 30748,
+          "len_pass": 28718,
+          "en_kept": 9832,
+          "ru_kept": 1664,
+          "parse_sec": 36.44
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725700651440.11/wet/CC-MAIN-20240912074814-20240912104814-00084.warc.wet.gz",
+          "bytes": 96658547,
+          "dl_sec": 3.41,
+          "raw_records": 30342,
+          "len_pass": 28104,
+          "en_kept": 9687,
+          "ru_kept": 1618,
+          "parse_sec": 16.75
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725700651460.54/wet/CC-MAIN-20240912142729-20240912172729-00084.warc.wet.gz",
+          "bytes": 97294270,
+          "dl_sec": 20.57,
+          "raw_records": 30690,
+          "len_pass": 28458,
+          "en_kept": 9741,
+          "ru_kept": 1613,
+          "parse_sec": 13.83
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725700651523.40/wet/CC-MAIN-20240913133933-20240913163933-00171.warc.wet.gz",
+          "bytes": 96059190,
+          "dl_sec": 12.34,
+          "raw_records": 30830,
+          "len_pass": 28534,
+          "en_kept": 9764,
+          "ru_kept": 1639,
+          "parse_sec": 24.72
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725700651535.66/wet/CC-MAIN-20240913165920-20240913195920-00559.warc.wet.gz",
+          "bytes": 95050540,
+          "dl_sec": 3.7,
+          "raw_records": 30244,
+          "len_pass": 27963,
+          "en_kept": 9681,
+          "ru_kept": 1498,
+          "parse_sec": 34.83
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725700651835.68/wet/CC-MAIN-20240918000844-20240918030844-00400.warc.wet.gz",
+          "bytes": 99038597,
+          "dl_sec": 12.23,
+          "raw_records": 30205,
+          "len_pass": 27924,
+          "en_kept": 9836,
+          "ru_kept": 1613,
+          "parse_sec": 24.24
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725700651899.75/wet/CC-MAIN-20240918133146-20240918163146-00626.warc.wet.gz",
+          "bytes": 96329461,
+          "dl_sec": 13.34,
+          "raw_records": 30271,
+          "len_pass": 28044,
+          "en_kept": 9685,
+          "ru_kept": 1595,
+          "parse_sec": 24.42
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725700652138.47/wet/CC-MAIN-20240920054402-20240920084402-00242.warc.wet.gz",
+          "bytes": 93930546,
+          "dl_sec": 12.88,
+          "raw_records": 29914,
+          "len_pass": 27635,
+          "en_kept": 9667,
+          "ru_kept": 1536,
+          "parse_sec": 24.23
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725700652278.82/wet/CC-MAIN-20240920122604-20240920152604-00701.warc.wet.gz",
+          "bytes": 91982487,
+          "dl_sec": 13.18,
+          "raw_records": 30026,
+          "len_pass": 27817,
+          "en_kept": 9490,
+          "ru_kept": 1664,
+          "parse_sec": 23.97
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725701419169.94/wet/CC-MAIN-20240920154713-20240920184713-00532.warc.wet.gz",
+          "bytes": 93053393,
+          "dl_sec": 13.19,
+          "raw_records": 29726,
+          "len_pass": 27488,
+          "en_kept": 9392,
+          "ru_kept": 1676,
+          "parse_sec": 24.06
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2024-38/segments/1725701423570.98/wet/CC-MAIN-20240920190822-20240920220822-00230.warc.wet.gz",
+          "bytes": 93067057,
+          "dl_sec": 12.94,
+          "raw_records": 29799,
+          "len_pass": 27547,
+          "en_kept": 9473,
+          "ru_kept": 1538,
+          "parse_sec": 23.74
+        }
+      ],
+      "raw_records_scanned": 363681,
+      "len_pass": 337376,
+      "before_dedup": 135597,
+      "after_dedup_en": 114918,
+      "after_dedup_ru": 19245
+    },
+    "2025": {
+      "year": 2025,
+      "crawl": "CC-MAIN-2025-38",
+      "total_wet_files": 100000,
+      "selected_shards": [
+        "crawl-data/CC-MAIN-2025-38/segments/1757047532706.12/wet/CC-MAIN-20250905204343-20250905234343-00579.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047532709.6/wet/CC-MAIN-20250905235037-20250906025037-00848.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047532837.60/wet/CC-MAIN-20250907040429-20250907070429-00860.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047532931.18/wet/CC-MAIN-20250907194546-20250907224546-00499.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047533074.40/wet/CC-MAIN-20250910035157-20250910065157-00849.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047533116.59/wet/CC-MAIN-20250910193300-20250910223300-00709.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047533192.48/wet/CC-MAIN-20250911201805-20250911231805-00943.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047533246.8/wet/CC-MAIN-20250912115430-20250912145430-00134.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047533477.96/wet/CC-MAIN-20250913125640-20250913155640-00360.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047533967.57/wet/CC-MAIN-20250915022230-20250915052230-00825.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047825160.78/wet/CC-MAIN-20250916184911-20250916214911-00268.warc.wet.gz",
+        "crawl-data/CC-MAIN-2025-38/segments/1757047825571.93/wet/CC-MAIN-20250917071651-20250917101651-00521.warc.wet.gz"
+      ],
+      "shard_stats": [
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047532706.12/wet/CC-MAIN-20250905204343-20250905234343-00579.warc.wet.gz",
+          "bytes": 79332778,
+          "dl_sec": 2.41,
+          "raw_records": 23436,
+          "len_pass": 21977,
+          "en_kept": 7583,
+          "ru_kept": 1255,
+          "parse_sec": 11.02
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047532709.6/wet/CC-MAIN-20250905235037-20250906025037-00848.warc.wet.gz",
+          "bytes": 78734793,
+          "dl_sec": 2.89,
+          "raw_records": 23689,
+          "len_pass": 22355,
+          "en_kept": 7721,
+          "ru_kept": 1275,
+          "parse_sec": 24.66
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047532837.60/wet/CC-MAIN-20250907040429-20250907070429-00860.warc.wet.gz",
+          "bytes": 81343892,
+          "dl_sec": 2.98,
+          "raw_records": 23597,
+          "len_pass": 22246,
+          "en_kept": 7681,
+          "ru_kept": 1166,
+          "parse_sec": 28.54
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047532931.18/wet/CC-MAIN-20250907194546-20250907224546-00499.warc.wet.gz",
+          "bytes": 75092296,
+          "dl_sec": 18.85,
+          "raw_records": 23079,
+          "len_pass": 21426,
+          "en_kept": 7359,
+          "ru_kept": 1216,
+          "parse_sec": 16.97
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047533074.40/wet/CC-MAIN-20250910035157-20250910065157-00849.warc.wet.gz",
+          "bytes": 73424976,
+          "dl_sec": 4.91,
+          "raw_records": 22822,
+          "len_pass": 21143,
+          "en_kept": 7119,
+          "ru_kept": 1241,
+          "parse_sec": 18.65
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047533116.59/wet/CC-MAIN-20250910193300-20250910223300-00709.warc.wet.gz",
+          "bytes": 75842900,
+          "dl_sec": 3.85,
+          "raw_records": 23330,
+          "len_pass": 21098,
+          "en_kept": 7157,
+          "ru_kept": 1303,
+          "parse_sec": 25.91
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047533192.48/wet/CC-MAIN-20250911201805-20250911231805-00943.warc.wet.gz",
+          "bytes": 73384556,
+          "dl_sec": 2.88,
+          "raw_records": 23484,
+          "len_pass": 21153,
+          "en_kept": 7095,
+          "ru_kept": 1290,
+          "parse_sec": 18.34
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047533246.8/wet/CC-MAIN-20250912115430-20250912145430-00134.warc.wet.gz",
+          "bytes": 74163812,
+          "dl_sec": 10.88,
+          "raw_records": 23404,
+          "len_pass": 21183,
+          "en_kept": 7201,
+          "ru_kept": 1261,
+          "parse_sec": 18.37
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047533477.96/wet/CC-MAIN-20250913125640-20250913155640-00360.warc.wet.gz",
+          "bytes": 74044355,
+          "dl_sec": 9.8,
+          "raw_records": 23078,
+          "len_pass": 20862,
+          "en_kept": 7171,
+          "ru_kept": 1227,
+          "parse_sec": 18.45
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047533967.57/wet/CC-MAIN-20250915022230-20250915052230-00825.warc.wet.gz",
+          "bytes": 76344595,
+          "dl_sec": 10.32,
+          "raw_records": 23328,
+          "len_pass": 21210,
+          "en_kept": 7128,
+          "ru_kept": 1210,
+          "parse_sec": 18.42
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047825160.78/wet/CC-MAIN-20250916184911-20250916214911-00268.warc.wet.gz",
+          "bytes": 72064507,
+          "dl_sec": 9.96,
+          "raw_records": 23190,
+          "len_pass": 20926,
+          "en_kept": 7100,
+          "ru_kept": 1269,
+          "parse_sec": 18.17
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2025-38/segments/1757047825571.93/wet/CC-MAIN-20250917071651-20250917101651-00521.warc.wet.gz",
+          "bytes": 74072497,
+          "dl_sec": 10.27,
+          "raw_records": 23282,
+          "len_pass": 20981,
+          "en_kept": 7244,
+          "ru_kept": 1247,
+          "parse_sec": 18.44
+        }
+      ],
+      "raw_records_scanned": 279719,
+      "len_pass": 256560,
+      "before_dedup": 102519,
+      "after_dedup_en": 86738,
+      "after_dedup_ru": 14896
+    },
+    "2026": {
+      "year": 2026,
+      "crawl": "CC-MAIN-2026-43",
+      "total_wet_files": 100000,
+      "selected_shards": [
+        "crawl-data/CC-MAIN-2026-43/segments/1791170054149.39/wet/CC-MAIN-20261006203358-20261006233358-00511.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170054174.61/wet/CC-MAIN-20261007024057-20261007054057-00770.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170054319.12/wet/CC-MAIN-20261008152407-20261008182407-00880.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170054429.52/wet/CC-MAIN-20261009220727-20261010010727-00301.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170054440.56/wet/CC-MAIN-20261010071749-20261010101749-00758.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170054614.7/wet/CC-MAIN-20261011200325-20261011230325-00538.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170054802.34/wet/CC-MAIN-20261013150634-20261013180634-00732.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170055137.36/wet/CC-MAIN-20261014093556-20261014123556-00180.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170057038.71/wet/CC-MAIN-20261015100516-20261015130516-00824.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170344220.79/wet/CC-MAIN-20261016012506-20261016042506-00416.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170349621.94/wet/CC-MAIN-20261017111501-20261017141501-00876.warc.wet.gz",
+        "crawl-data/CC-MAIN-2026-43/segments/1791170350334.91/wet/CC-MAIN-20261017233113-20261018023113-00298.warc.wet.gz"
+      ],
+      "shard_stats": [
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170054149.39/wet/CC-MAIN-20261006203358-20261006233358-00511.warc.wet.gz",
+          "bytes": 63996175,
+          "dl_sec": 1.91,
+          "raw_records": 21404,
+          "len_pass": 19970,
+          "en_kept": 7116,
+          "ru_kept": 1168,
+          "parse_sec": 17.66
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170054174.61/wet/CC-MAIN-20261007024057-20261007054057-00770.warc.wet.gz",
+          "bytes": 65068712,
+          "dl_sec": 2.5,
+          "raw_records": 21469,
+          "len_pass": 19942,
+          "en_kept": 7042,
+          "ru_kept": 1135,
+          "parse_sec": 25.53
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170054319.12/wet/CC-MAIN-20261008152407-20261008182407-00880.warc.wet.gz",
+          "bytes": 63520663,
+          "dl_sec": 0.96,
+          "raw_records": 21000,
+          "len_pass": 19799,
+          "en_kept": 6906,
+          "ru_kept": 1175,
+          "parse_sec": 9.65
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170054429.52/wet/CC-MAIN-20261009220727-20261010010727-00301.warc.wet.gz",
+          "bytes": 65915128,
+          "dl_sec": 11.58,
+          "raw_records": 21188,
+          "len_pass": 19985,
+          "en_kept": 7219,
+          "ru_kept": 1192,
+          "parse_sec": 15.47
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170054440.56/wet/CC-MAIN-20261010071749-20261010101749-00758.warc.wet.gz",
+          "bytes": 64855366,
+          "dl_sec": 9.27,
+          "raw_records": 21180,
+          "len_pass": 20001,
+          "en_kept": 6968,
+          "ru_kept": 1203,
+          "parse_sec": 17.6
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170054614.7/wet/CC-MAIN-20261011200325-20261011230325-00538.warc.wet.gz",
+          "bytes": 64223958,
+          "dl_sec": 10.18,
+          "raw_records": 21327,
+          "len_pass": 19832,
+          "en_kept": 7010,
+          "ru_kept": 1106,
+          "parse_sec": 17.42
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170054802.34/wet/CC-MAIN-20261013150634-20261013180634-00732.warc.wet.gz",
+          "bytes": 63205565,
+          "dl_sec": 9.77,
+          "raw_records": 20685,
+          "len_pass": 19607,
+          "en_kept": 7003,
+          "ru_kept": 1141,
+          "parse_sec": 17.16
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170055137.36/wet/CC-MAIN-20261014093556-20261014123556-00180.warc.wet.gz",
+          "bytes": 63116426,
+          "dl_sec": 10.14,
+          "raw_records": 20761,
+          "len_pass": 19734,
+          "en_kept": 7028,
+          "ru_kept": 1185,
+          "parse_sec": 17.46
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170057038.71/wet/CC-MAIN-20261015100516-20261015130516-00824.warc.wet.gz",
+          "bytes": 62610269,
+          "dl_sec": 9.77,
+          "raw_records": 20906,
+          "len_pass": 19814,
+          "en_kept": 6869,
+          "ru_kept": 1185,
+          "parse_sec": 17.46
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170344220.79/wet/CC-MAIN-20261016012506-20261016042506-00416.warc.wet.gz",
+          "bytes": 63058160,
+          "dl_sec": 9.9,
+          "raw_records": 21051,
+          "len_pass": 19683,
+          "en_kept": 7058,
+          "ru_kept": 1105,
+          "parse_sec": 16.98
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170349621.94/wet/CC-MAIN-20261017111501-20261017141501-00876.warc.wet.gz",
+          "bytes": 62980931,
+          "dl_sec": 9.41,
+          "raw_records": 21018,
+          "len_pass": 19956,
+          "en_kept": 7088,
+          "ru_kept": 1229,
+          "parse_sec": 17.05
+        },
+        {
+          "shard": "crawl-data/CC-MAIN-2026-43/segments/1791170350334.91/wet/CC-MAIN-20261017233113-20261018023113-00298.warc.wet.gz",
+          "bytes": 64591396,
+          "dl_sec": 9.24,
+          "raw_records": 20939,
+          "len_pass": 19676,
+          "en_kept": 6987,
+          "ru_kept": 1122,
+          "parse_sec": 17.09
+        }
+      ],
+      "raw_records_scanned": 252928,
+      "len_pass": 237999,
+      "before_dedup": 98240,
+      "after_dedup_en": 83745,
+      "after_dedup_ru": 13915
+    }
+  }
+}

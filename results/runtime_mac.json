@@ -1,0 +1,17 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.11.11",
+  "device": "cpu",
+  "seed": 42,
+  "n_benchmark": 3000,
+  "seconds_3000": 141.04222749998735,
+  "n_public": 4113,
+  "seconds_public": 91.25286508300633,
+  "peak_child_rss_mib": 1317.921875,
+  "equal_pred_3000": true,
+  "max_score_delta_3000": 0.0,
+  "max_delta_vs_saved": 0.0,
+  "sample_rows": 20,
+  "edge_rows": 5,
+  "longest_edge_chars": 650000
+}

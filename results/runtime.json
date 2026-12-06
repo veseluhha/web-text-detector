@@ -1,0 +1,17 @@
+{
+  "platform": "Linux-6.8.0-1058-nvidia-x86_64-with-glibc2.35",
+  "python": "3.11.9",
+  "device": "cpu",
+  "seed": 42,
+  "n_benchmark": 3000,
+  "seconds_3000": 73.2957624780247,
+  "n_public": 4113,
+  "seconds_public": 94.49767363502178,
+  "peak_child_rss_mib": 1785.13671875,
+  "equal_pred_3000": true,
+  "max_score_delta_3000": 0.0,
+  "max_delta_vs_saved": 7.841152624976644e-06,
+  "sample_rows": 20,
+  "edge_rows": 5,
+  "longest_edge_chars": 650000
+}
